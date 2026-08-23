@@ -1,7 +1,7 @@
 ﻿import React from 'react';
-import { SparklesIcon, PlusIcon, MessageSquareIcon, FolderIcon, SettingsIcon, BrainIcon } from '../Icons';
+import { SparklesIcon, PlusIcon, MessageSquareIcon, FolderIcon, SettingsIcon } from '../Icons';
 
-export default function Sidebar({ conversations, activeId, onSelect, onNewChat, onOpenKnowledge, onOpenSettings, onOpenNeuralCore }) {
+export default function Sidebar({ conversations, activeId, onSelect, onNewChat, onOpenKnowledge, onOpenSettings }) {
   return (
     <aside className="sidebar">
       <div className="sidebar-header">
@@ -42,9 +42,6 @@ export default function Sidebar({ conversations, activeId, onSelect, onNewChat, 
       </div>
 
       <div className="sidebar-footer">
-        <div className="sidebar-footer-item" onClick={onOpenNeuralCore} style={{ color: '#38bdf8', fontWeight: 600 }}>
-          <BrainIcon size={14} /> Neural Core Studio
-        </div>
         <div className="sidebar-footer-item" onClick={onOpenKnowledge}>
           <FolderIcon size={14} /> Knowledge Stores
         </div>
