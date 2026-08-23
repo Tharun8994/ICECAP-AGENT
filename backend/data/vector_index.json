@@ -1,0 +1,22 @@
+[
+  {
+    "chunk_id": "sample_sop.txt_chunk_0",
+    "text": "Standard Operating Procedure: Enterprise Security Protocol\nSection 1: Data Encryption and Local-First Storage\nAll workplace copilot instances must execute 100% on the employee local device. \nNo user documents or sensitive training logs are permitted to egress to third-party public clouds without explicit company KMS tokens.\nAll vector embeddings are indexed in local ChromaDB collections.",
+    "metadata": {
+      "file_name": "sample_sop.txt",
+      "file_path": "data\\sample_sop.txt",
+      "chunk_index": 0,
+      "total_chunks": 2
+    }
+  },
+  {
+    "chunk_id": "sample_sop.txt_chunk_1",
+    "text": "Section 2: Incident Escalation & Response\nIf an employee encounters an unresolvable error in their workflow, they should run diagnostic logs and notify the IT Security operations team immediately.",
+    "metadata": {
+      "file_name": "sample_sop.txt",
+      "file_path": "data\\sample_sop.txt",
+      "chunk_index": 1,
+      "total_chunks": 2
+    }
+  }
+]

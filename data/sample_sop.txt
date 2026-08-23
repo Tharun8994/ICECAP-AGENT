@@ -1,0 +1,8 @@
+Standard Operating Procedure: Enterprise Security Protocol
+Section 1: Data Encryption and Local-First Storage
+All workplace copilot instances must execute 100% on the employee local device. 
+No user documents or sensitive training logs are permitted to egress to third-party public clouds without explicit company KMS tokens.
+All vector embeddings are indexed in local ChromaDB collections.
+
+Section 2: Incident Escalation & Response
+If an employee encounters an unresolvable error in their workflow, they should run diagnostic logs and notify the IT Security operations team immediately.
