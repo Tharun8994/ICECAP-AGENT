@@ -1,4 +1,4 @@
-﻿name: CI Suite & Build Verification
+name: CI Suite & Build Verification
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
 
 jobs:
   frontend-build:
-    name: ⚡ Vite Frontend Build Check
+    name: ? Vite Frontend Build Check
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
@@ -17,7 +17,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22
           cache: 'npm'
 
       - name: Install Dependencies
@@ -27,7 +27,7 @@ jobs:
         run: npm run build
 
   backend-verify:
-    name: 🐍 Python Backend Syntax Check
+    name: ?? Python Backend Syntax Check
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
