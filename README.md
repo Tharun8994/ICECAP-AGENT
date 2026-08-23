@@ -1,7 +1,7 @@
-<div align="center">
+ï»¿<div align="center">
 
 <!-- HERO BANNER -->
-
+<img src="./.github/assets/neural_core_snowfall.gif" width="100%" alt="Neural Core Banner" />
 
 <br/>
 
@@ -22,10 +22,10 @@
 <br/>
 
 <p align="center">
-  <a href="#-key-features"><b>Explore Features</b></a> •
-  <a href="#-system-architecture"><b>Architecture</b></a> •
-  <a href="#-quick-start"><b>Quick Start</b></a> •
-  <a href="#-neural-core-studio-tabs"><b>Neural Studio</b></a> •
+  <a href="#-key-features"><b>Explore Features</b></a> â€¢
+  <a href="#-system-architecture"><b>Architecture</b></a> â€¢
+  <a href="#-quick-start"><b>Quick Start</b></a> â€¢
+  <a href="#-neural-core-studio-tabs"><b>Neural Studio</b></a> â€¢
   <a href="#-security--guardrails"><b>Security</b></a>
 </p>
 
@@ -148,12 +148,12 @@ flowchart TD
 
 ```
 +--------------------------------------------------------------------------------------------+
-¦  TAB 1: UNIVERSAL POOL       ¦  TAB 2: IDENTITY & VOICE     ¦  TAB 3: OS ACCESS & RULES    ¦
-+------------------------------+------------------------------+------------------------------¦
-¦ • CPU / RAM Host Telemetry   ¦ • Custom Agent Name & Tone   ¦ • Pre-Egress PII Redaction   ¦
-¦ • Multi-Key Cloud Pool       ¦ • Web Speech API Voices      ¦ • Token & Secret Masking     ¦
-¦ • Top 10 Local Edge GGUFs    ¦ • Pitch & Rate Sliders       ¦ • Sandboxed Command Runner   ¦
-¦ • Custom Model Registration  ¦ • Real-Time Voice Tester     ¦ • Audit Log & Privacy Status ¦
+Â¦  TAB 1: UNIVERSAL POOL       Â¦  TAB 2: IDENTITY & VOICE     Â¦  TAB 3: OS ACCESS & RULES    Â¦
++------------------------------+------------------------------+------------------------------Â¦
+Â¦ â€¢ CPU / RAM Host Telemetry   Â¦ â€¢ Custom Agent Name & Tone   Â¦ â€¢ Pre-Egress PII Redaction   Â¦
+Â¦ â€¢ Multi-Key Cloud Pool       Â¦ â€¢ Web Speech API Voices      Â¦ â€¢ Token & Secret Masking     Â¦
+Â¦ â€¢ Top 10 Local Edge GGUFs    Â¦ â€¢ Pitch & Rate Sliders       Â¦ â€¢ Sandboxed Command Runner   Â¦
+Â¦ â€¢ Custom Model Registration  Â¦ â€¢ Real-Time Voice Tester     Â¦ â€¢ Audit Log & Privacy Status Â¦
 +--------------------------------------------------------------------------------------------+
 ```
 
@@ -200,24 +200,24 @@ Visit **`http://localhost:5173`** in your browser to access the live copilot!
 ```
 NEURAL--CORE-ASSISTANT/
 +-- .github/workflows/          # ?? GitHub Actions CI/CD automated build workflows
-¦   +-- ci.yml
+Â¦   +-- ci.yml
 +-- backend/                    # ?? FastAPI Backend & Neural Core Engine
-¦   +-- app/
-¦   ¦   +-- agentic/            # ?? Autonomous agent runner & tool execution
-¦   ¦   +-- guardrails/         # ??? Pre-egress PII & credential sanitizer
-¦   ¦   +-- llm/                # ? Local Gemma, Cloud Gemini adapter, Council mode
-¦   ¦   +-- personas/           # ?? Persona definitions & prompt engineering
-¦   ¦   +-- rag/                # ?? ChromaDB vector index & document parser
-¦   ¦   +-- routers/            # ?? REST API endpoints (Chat, System, Settings)
-¦   +-- requirements.txt
+Â¦   +-- app/
+Â¦   Â¦   +-- agentic/            # ?? Autonomous agent runner & tool execution
+Â¦   Â¦   +-- guardrails/         # ??? Pre-egress PII & credential sanitizer
+Â¦   Â¦   +-- llm/                # ? Local Gemma, Cloud Gemini adapter, Council mode
+Â¦   Â¦   +-- personas/           # ?? Persona definitions & prompt engineering
+Â¦   Â¦   +-- rag/                # ?? ChromaDB vector index & document parser
+Â¦   Â¦   +-- routers/            # ?? REST API endpoints (Chat, System, Settings)
+Â¦   +-- requirements.txt
 +-- src/                        # ?? React 18 + Vite Frontend Application
-¦   +-- components/
-¦   ¦   +-- Chat/               # ?? Responsive Chat Window & message bubbles
-¦   ¦   +-- NeuralCore/         # ?? Master Neural Core Studio modal
-¦   ¦   +-- Settings/           # ?? Diagnostics & system settings
-¦   ¦   +-- Sidebar/            # ??? Active threads & navigation dock
-¦   ¦   +-- SourcePanel/        # ?? Glowing Neural Core button & Citations
-¦   +-- App.jsx
+Â¦   +-- components/
+Â¦   Â¦   +-- Chat/               # ?? Responsive Chat Window & message bubbles
+Â¦   Â¦   +-- NeuralCore/         # ?? Master Neural Core Studio modal
+Â¦   Â¦   +-- Settings/           # ?? Diagnostics & system settings
+Â¦   Â¦   +-- Sidebar/            # ??? Active threads & navigation dock
+Â¦   Â¦   +-- SourcePanel/        # ?? Glowing Neural Core button & Citations
+Â¦   +-- App.jsx
 +-- src-tauri/                  # ?? Rust Tauri native desktop wrapper
 +-- start-copilot.bat           # ?? 1-Click Windows execution script
 +-- vite.config.js
