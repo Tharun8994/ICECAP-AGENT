@@ -219,20 +219,8 @@ NEURAL--CORE-ASSISTANT/
 
 ---
 
-<div align="center">
-
-
-
-<sub>Engineered with precision for modern enterprise teams. Antigravity AI Engineering Suite &copy; 2026.</sub>
-
-</div>
-
 ---
 
 <div align="center">
-  <img src="./.github/assets/footer_aurora_clean.gif" width="100%" alt="Aesthetic Horizon Aurora" />
-  <br/>
-  <p align="center">
-    <sub>Engineered with sovereign intelligence & zero-egress privacy. Neural Core Suite © 2026 Mani.</sub>
-  </p>
+  <sub>Engineered with sovereign intelligence & zero-egress privacy. MIT Licensed.</sub>
 </div>
