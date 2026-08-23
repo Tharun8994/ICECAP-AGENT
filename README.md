@@ -16,7 +16,7 @@
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-2.5_Flash-8E75B2?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev)
 [![Google Gemma](https://img.shields.io/badge/Google_Gemma-4_Edge_GGUF-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/gemma)
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Store-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)](https://trychroma.com)
-[![CI Build](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/maniscap/NEURAL--CORE-ASSISTANT/actions)
+[![CI Build](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/Tharun8994/NEURAL--CORE-ASSISTANT/actions)
 [![License](https://img.shields.io/badge/License-MIT-00E676?style=for-the-badge)](LICENSE)
 
 <br/>
@@ -162,7 +162,7 @@ flowchart TD
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/maniscap/NEURAL--CORE-ASSISTANT.git
+git clone https://github.com/Tharun8994/NEURAL--CORE-ASSISTANT.git
 cd NEURAL--CORE-ASSISTANT
 
 # 2. Install frontend dependencies
