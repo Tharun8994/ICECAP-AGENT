@@ -1,0 +1,119 @@
+﻿<svg fill="none" viewBox="0 0 900 220" width="100%" height="220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#050814" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="900" height="220" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Cyber Grid Lines -->
+  <path d="M0 60 H900 M0 110 H900 M0 160 H900" stroke="#38bdf8" stroke-opacity="0.05" stroke-dasharray="6 6"/>
+  <path d="M150 0 V220 M300 0 V220 M450 0 V220 M600 0 V220 M750 0 V220" stroke="#818cf8" stroke-opacity="0.05" stroke-dasharray="6 6"/>
+
+  <!-- Animated Falling Snowflakes -->
+  <g fill="#e0f2fe" opacity="0.8">
+    <!-- Snowflake 1 -->
+    <text font-size="16" y="0">
+      ❄
+      <animate attributeName="x" values="80;95;80" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0.9;0" dur="5s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 2 -->
+    <text font-size="20" y="0">
+      ❄
+      <animate attributeName="x" values="220;200;220" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="7s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 3 -->
+    <text font-size="14" y="0">
+      ❅
+      <animate attributeName="x" values="380;400;380" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.8;0.8;0" dur="6s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 4 -->
+    <text font-size="22" y="0">
+      ❄
+      <animate attributeName="x" values="520;505;520" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" dur="8s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 5 -->
+    <text font-size="15" y="0">
+      ❅
+      <animate attributeName="x" values="680;700;680" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="6.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0.85;0" dur="6.5s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 6 -->
+    <text font-size="18" y="0">
+      ❄
+      <animate attributeName="x" values="810;790;810" dur="6.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="7.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0.9;0" dur="7.2s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 7 -->
+    <text font-size="12" y="0">
+      •
+      <animate attributeName="x" values="140;160;140" dur="3.8s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="4.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.7;0.7;0" dur="4.8s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 8 -->
+    <text font-size="13" y="0">
+      •
+      <animate attributeName="x" values="450;430;450" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="5.5s" repeatCount="indefinite" />
+    </text>
+
+    <!-- Snowflake 9 -->
+    <text font-size="12" y="0">
+      •
+      <animate attributeName="x" values="750;770;750" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="-10;230" dur="5.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.7;0.7;0" dur="5.2s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Title Badge -->
+  <g text-anchor="middle">
+    <!-- Glowing Title -->
+    <text x="450" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="900" fill="url(#textGrad)" letter-spacing="1.5" filter="url(#neonGlow)">
+      ⚡ NEURAL CORE ASSISTANT
+    </text>
+
+    <!-- Subtitle -->
+    <text x="450" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="500" fill="#94a3b8" letter-spacing="0.5">
+      Next-Generation Offline-First Workplace Copilot • Dual-Model Council • Zero-Egress Privacy
+    </text>
+
+    <!-- Glowing Pill Badge -->
+    <rect x="310" y="165" width="280" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="450" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">
+      🔒 AIR-GAPPED PRIVACY • GEMMA 4 EDGE
+    </text>
+  </g>
+</svg>
