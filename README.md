@@ -1,7 +1,7 @@
 ﻿<div align="center">
 
 <!-- HERO BANNER -->
-<img src="./.github/assets/neural_core_snowfall.gif" width="100%" alt="Neural Core Banner" />
+<img src="./.github/assets/winter_atmosphere_snowfall.gif" width="100%" alt="Winter Atmosphere Snowfall" />
 
 <br/>
 
