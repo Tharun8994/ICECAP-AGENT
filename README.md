@@ -1,7 +1,7 @@
-﻿<div align="center">
+<div align="center">
 
 <!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,12,20&height=220&section=header&text=⚡%20NEURAL%20CORE%20ASSISTANT&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Next-Gen%20Offline-First%20Workplace%20Copilot%20%E2%80%A2%20Dual-Model%20Council%20%E2%80%A2%20Zero-Egress%20Privacy&descSize=14&descAlignY=62&descColor=a5f3fc" width="100%" alt="Neural Core Header" />
+
 
 <br/>
 
@@ -22,10 +22,10 @@
 <br/>
 
 <p align="center">
-  <a href="#-key-features"><b>Explore Features</b></a> •
-  <a href="#-system-architecture"><b>Architecture</b></a> •
-  <a href="#-quick-start"><b>Quick Start</b></a> •
-  <a href="#-neural-core-studio-tabs"><b>Neural Studio</b></a> •
+  <a href="#-key-features"><b>Explore Features</b></a> �
+  <a href="#-system-architecture"><b>Architecture</b></a> �
+  <a href="#-quick-start"><b>Quick Start</b></a> �
+  <a href="#-neural-core-studio-tabs"><b>Neural Studio</b></a> �
   <a href="#-security--guardrails"><b>Security</b></a>
 </p>
 
@@ -33,7 +33,7 @@
 
 </div>
 
-## 🌌 Executive Summary
+## ?? Executive Summary
 
 **Neural Core Assistant (AESC)** is an enterprise-grade AI Employee Support Copilot engineered to eliminate the compromise between **state-of-the-art cloud intelligence** and **air-gapped confidential privacy**.
 
@@ -41,7 +41,7 @@ Equipped with a standalone **Neural Core Studio**, AESC enables real-time switch
 
 ---
 
-## 🏛️ System Architecture
+## ??? System Architecture
 
 ```mermaid
 flowchart TD
@@ -52,38 +52,38 @@ flowchart TD
     classDef cloud fill:#312e81,stroke:#6366f1,stroke-width:2px,color:#fff;
     classDef vector fill:#451a03,stroke:#f59e0b,stroke-width:2px,color:#fff;
 
-    subgraph Client["🖥️ Enterprise Client Workspace (React 18 + Vite)"]
-        UI["💬 Chat & Command Interface"]:::client
-        NC["🧠 Neural Core Studio (Right Dock)"]:::client
-        Voice["🎙️ Identity & Voice Synthesizer"]:::client
+    subgraph Client["??? Enterprise Client Workspace (React 18 + Vite)"]
+        UI["?? Chat & Command Interface"]:::client
+        NC["?? Neural Core Studio (Right Dock)"]:::client
+        Voice["??? Identity & Voice Synthesizer"]:::client
     end
 
-    subgraph Guardrails["🛡️ Pre-Egress Sanitization Barrier"]
-        Sanitizer["🔒 Regex & NLP Sanitizer"]:::guard
-        Masking["🎭 Auto-Redact Passwords, API Keys & PII"]:::guard
+    subgraph Guardrails["??? Pre-Egress Sanitization Barrier"]
+        Sanitizer["?? Regex & NLP Sanitizer"]:::guard
+        Masking["?? Auto-Redact Passwords, API Keys & PII"]:::guard
     end
 
-    subgraph Router["⚡ Neural Core Engine (FastAPI)"]
+    subgraph Router["? Neural Core Engine (FastAPI)"]
         ExecRouter{"Dynamic Mode Router"}:::core
         
-        subgraph EdgePool["🔒 Local Edge Engine (Zero-Egress)"]
+        subgraph EdgePool["?? Local Edge Engine (Zero-Egress)"]
             Gemma["Google Gemma 4 (E2B / E4B GGUF)"]:::edge
             Llama["llama-cpp-python AVX2/CUDA Acceleration"]:::edge
         end
 
-        subgraph Council["⚖️ Dual-Model Consensus Council"]
+        subgraph Council["?? Dual-Model Consensus Council"]
             J1["Judge 1: Local Gemma 4"]:::edge
             J2["Judge 2: Gemini 2.5 Flash"]:::cloud
             Verifier["Cross-Verification & Fact Synthesis"]:::core
         end
 
-        subgraph CloudPool["☁️ Resilient Cloud Multi-Key Pool"]
+        subgraph CloudPool["?? Resilient Cloud Multi-Key Pool"]
             GeminiFlash["Gemini 2.5 Flash / 3.7 Flash"]:::cloud
             Failover["Round-Robin Failover & Rate Guard"]:::cloud
         end
     end
 
-    subgraph Storage["📚 Local Knowledge & Memory"]
+    subgraph Storage["?? Local Knowledge & Memory"]
         Chroma["ChromaDB Vector Store"]:::vector
         Parser["Document Ingestion & Chunking"]:::vector
     end
@@ -101,12 +101,12 @@ flowchart TD
 
 ---
 
-## 💎 Core Innovation & Capabilities
+## ?? Core Innovation & Capabilities
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Standalone Neural Core Studio</h3>
+      <h3>?? Standalone Neural Core Studio</h3>
       <ul>
         <li><b>Universal Model Pool:</b> Hardware telemetry monitoring (RAM, VRAM, CPU throttling), multi-key cloud pools, and top 10 verified local GGUF models.</li>
         <li><b>Custom Registration:</b> Register and benchmark any open-source GGUF model dynamically.</li>
@@ -114,7 +114,7 @@ flowchart TD
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>⚖️ Dual-Model Consensus Council</h3>
+      <h3>?? Dual-Model Consensus Council</h3>
       <ul>
         <li><b>Simultaneous Inference:</b> Runs prompts through both Local Gemma 4 and Cloud Gemini concurrently.</li>
         <li><b>Automated Fact-Checking:</b> Cross-examines statements to eliminate AI hallucinations.</li>
@@ -124,7 +124,7 @@ flowchart TD
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔒 100% Offline Edge Execution</h3>
+      <h3>?? 100% Offline Edge Execution</h3>
       <ul>
         <li><b>Zero Data Egress:</b> All inference calculations execute 100% locally on your CPU/GPU hardware.</li>
         <li><b>Gemma 4 Family:</b> High-speed quantized GGUF weights running without internet access.</li>
@@ -132,7 +132,7 @@ flowchart TD
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ Pre-Egress Security Guardrails</h3>
+      <h3>??? Pre-Egress Security Guardrails</h3>
       <ul>
         <li><b>Automated PII Masking:</b> Real-time redaction of SSNs, emails, phone numbers, and secrets.</li>
         <li><b>Credential Interception:</b> Prevents proprietary API tokens from ever reaching cloud endpoints.</li>
@@ -144,22 +144,22 @@ flowchart TD
 
 ---
 
-## 🎛️ Neural Core Studio Tabs
+## ??? Neural Core Studio Tabs
 
 ```
-┌──────────────────────────────┬──────────────────────────────┬──────────────────────────────┐
-│  TAB 1: UNIVERSAL POOL       │  TAB 2: IDENTITY & VOICE     │  TAB 3: OS ACCESS & RULES    │
-├──────────────────────────────┼──────────────────────────────┼──────────────────────────────┤
-│ • CPU / RAM Host Telemetry   │ • Custom Agent Name & Tone   │ • Pre-Egress PII Redaction   │
-│ • Multi-Key Cloud Pool       │ • Web Speech API Voices      │ • Token & Secret Masking     │
-│ • Top 10 Local Edge GGUFs    │ • Pitch & Rate Sliders       │ • Sandboxed Command Runner   │
-│ • Custom Model Registration  │ • Real-Time Voice Tester     │ • Audit Log & Privacy Status │
-└──────────────────────────────┴──────────────────────────────┴──────────────────────────────┘
++--------------------------------------------------------------------------------------------+
+�  TAB 1: UNIVERSAL POOL       �  TAB 2: IDENTITY & VOICE     �  TAB 3: OS ACCESS & RULES    �
++------------------------------+------------------------------+------------------------------�
+� � CPU / RAM Host Telemetry   � � Custom Agent Name & Tone   � � Pre-Egress PII Redaction   �
+� � Multi-Key Cloud Pool       � � Web Speech API Voices      � � Token & Secret Masking     �
+� � Top 10 Local Edge GGUFs    � � Pitch & Rate Sliders       � � Sandboxed Command Runner   �
+� � Custom Model Registration  � � Real-Time Voice Tester     � � Audit Log & Privacy Status �
++--------------------------------------------------------------------------------------------+
 ```
 
 ---
 
-## 🚀 Quick Start & Installation
+## ?? Quick Start & Installation
 
 ### Prerequisites
 * **Node.js** `v18.0+` & **npm**
@@ -195,39 +195,39 @@ Visit **`http://localhost:5173`** in your browser to access the live copilot!
 
 ---
 
-## 📂 Repository Structure
+## ?? Repository Structure
 
 ```
 NEURAL--CORE-ASSISTANT/
-├── .github/workflows/          # ⚙️ GitHub Actions CI/CD automated build workflows
-│   └── ci.yml
-├── backend/                    # 🐍 FastAPI Backend & Neural Core Engine
-│   ├── app/
-│   │   ├── agentic/            # 🤖 Autonomous agent runner & tool execution
-│   │   ├── guardrails/         # 🛡️ Pre-egress PII & credential sanitizer
-│   │   ├── llm/                # ⚡ Local Gemma, Cloud Gemini adapter, Council mode
-│   │   ├── personas/           # 🎭 Persona definitions & prompt engineering
-│   │   ├── rag/                # 📚 ChromaDB vector index & document parser
-│   │   └── routers/            # 🌐 REST API endpoints (Chat, System, Settings)
-│   └── requirements.txt
-├── src/                        # ⚛️ React 18 + Vite Frontend Application
-│   ├── components/
-│   │   ├── Chat/               # 💬 Responsive Chat Window & message bubbles
-│   │   ├── NeuralCore/         # 🧠 Master Neural Core Studio modal
-│   │   ├── Settings/           # ⚙️ Diagnostics & system settings
-│   │   ├── Sidebar/            # 🗂️ Active threads & navigation dock
-│   │   └── SourcePanel/        # 📑 Glowing Neural Core button & Citations
-│   └── App.jsx
-├── src-tauri/                  # 🦀 Rust Tauri native desktop wrapper
-├── start-copilot.bat           # 🚀 1-Click Windows execution script
-└── vite.config.js
++-- .github/workflows/          # ?? GitHub Actions CI/CD automated build workflows
+�   +-- ci.yml
++-- backend/                    # ?? FastAPI Backend & Neural Core Engine
+�   +-- app/
+�   �   +-- agentic/            # ?? Autonomous agent runner & tool execution
+�   �   +-- guardrails/         # ??? Pre-egress PII & credential sanitizer
+�   �   +-- llm/                # ? Local Gemma, Cloud Gemini adapter, Council mode
+�   �   +-- personas/           # ?? Persona definitions & prompt engineering
+�   �   +-- rag/                # ?? ChromaDB vector index & document parser
+�   �   +-- routers/            # ?? REST API endpoints (Chat, System, Settings)
+�   +-- requirements.txt
++-- src/                        # ?? React 18 + Vite Frontend Application
+�   +-- components/
+�   �   +-- Chat/               # ?? Responsive Chat Window & message bubbles
+�   �   +-- NeuralCore/         # ?? Master Neural Core Studio modal
+�   �   +-- Settings/           # ?? Diagnostics & system settings
+�   �   +-- Sidebar/            # ??? Active threads & navigation dock
+�   �   +-- SourcePanel/        # ?? Glowing Neural Core button & Citations
+�   +-- App.jsx
++-- src-tauri/                  # ?? Rust Tauri native desktop wrapper
++-- start-copilot.bat           # ?? 1-Click Windows execution script
++-- vite.config.js
 ```
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,6,12,20&height=100&section=footer" width="100%" alt="Footer Banner" />
+
 
 <sub>Engineered with precision for modern enterprise teams. Antigravity AI Engineering Suite &copy; 2026.</sub>
 
