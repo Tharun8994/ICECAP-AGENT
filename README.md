@@ -226,3 +226,13 @@ NEURAL--CORE-ASSISTANT/
 <sub>Engineered with precision for modern enterprise teams. Antigravity AI Engineering Suite &copy; 2026.</sub>
 
 </div>
+
+---
+
+<div align="center">
+  <img src="./.github/assets/footer_pulse.gif" width="100%" alt="Footer Horizon Pulse" />
+  <br/>
+  <p align="center">
+    <sub>Engineered with sovereign intelligence & zero-egress privacy. Neural Core Suite © 2026 Mani.</sub>
+  </p>
+</div>
